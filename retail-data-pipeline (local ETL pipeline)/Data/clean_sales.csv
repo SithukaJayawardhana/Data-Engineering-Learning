@@ -1,0 +1,7 @@
+order_id,branch,product,quantity,unit_price,revenue
+1001,Colombo,Apple,3,100.0,300.0
+1002,Matara,Mango,2,200.0,400.0
+1003,Galle,Banana,5,80.0,400.0
+1004,Colombo,Mango,4,200.0,800.0
+1005,Kandy,Apple,2,100.0,200.0
+1007,Colombo,Apple,5,100.0,500.0
